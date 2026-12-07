@@ -1,0 +1,6 @@
+[user]
+	name = Anto Popescu
+	email = terroseenmarory@gmail.com
+[alias]
+	st = status -sb
+	co = checkout
